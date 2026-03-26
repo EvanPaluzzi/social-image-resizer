@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #0e0a07;
+  color: #c9b89e;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Orange-tinted range slider */
+input[type="range"].orange-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+input[type="range"].orange-slider::-webkit-slider-runnable-track {
+  height: 4px;
+  background: #3a2a1a;
+  border-radius: 99px;
+}
+input[type="range"].orange-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #f97316;
+  margin-top: -6px;
+  box-shadow: 0 0 8px rgba(249,115,22,0.5);
+}
+input[type="range"].orange-slider::-moz-range-track {
+  height: 4px;
+  background: #3a2a1a;
+  border-radius: 99px;
+}
+input[type="range"].orange-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border: none;
+  border-radius: 50%;
+  background: #f97316;
+  box-shadow: 0 0 8px rgba(249,115,22,0.5);
+}
